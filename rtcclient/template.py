@@ -157,11 +157,10 @@ class Templater(RTCBase):
         :return: a :class:`set` contains all the needed attributes
         :rtype: set
         """
-
         try:
-            temp_source = self.environment.loader.get_source(
-                self.environment, template)
-            return self.listFieldsFromSource(temp_source)
+            temp = self.environment.get_template(template)
+            template_source = temp.source
+            return self.listFieldsFromSource(template_source)
         except AttributeError:
             err_msg = "Invalid value for 'template'"
             self.log.error(err_msg)

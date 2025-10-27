@@ -55,17 +55,8 @@ def capitalize(keyword):
     :param keyword: the input string
     :return: the capitalized string
     """
-
-    if keyword is None:
-        raise BadValue("Invalid value. None is not supported")
-
-    if isinstance(keyword, six.string_types):
-        if len(keyword) > 1:
-            return keyword[0].upper() + keyword[1:]
-        else:
-            return keyword.capitalize()
-    else:
-        raise BadValue("Input value %s is not string type" % keyword)
+    """TODO: Implement this function"""
+    pass
 
 
 def remove_empty_elements(docs):

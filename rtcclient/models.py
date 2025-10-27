@@ -225,7 +225,8 @@ class Change(FieldBase):
     log = logging.getLogger("models.Change")
 
     def __init__(self, url, rtc_obj, raw_data=None):
-        FieldBase.__init__(self, url, rtc_obj, raw_data)
+        """TODO: Implement this function"""
+        FieldBase.__init__(self, url, rtc_obj, raw_data=raw_data)
 
     def __str__(self):
         return self.internalId
