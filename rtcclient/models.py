@@ -41,8 +41,10 @@ class Member(FieldBase):
 
 class Administrator(Member):
     """The administrator of the project area"""
-
-    log = logging.getLogger("models.Administrator")
+    log = logging.getLogger('models.Administrator')
+    
+    def __init__(self, url, rtc_obj, raw_data=None):
+        Member.__init__(self, url, rtc_obj, raw_data=raw_data)
 
 
 class ItemType(FieldBase):

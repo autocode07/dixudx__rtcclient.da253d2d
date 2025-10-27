@@ -157,15 +157,8 @@ class Templater(RTCBase):
         :return: a :class:`set` contains all the needed attributes
         :rtype: set
         """
-
-        try:
-            temp_source = self.environment.loader.get_source(
-                self.environment, template)
-            return self.listFieldsFromSource(temp_source)
-        except AttributeError:
-            err_msg = "Invalid value for 'template'"
-            self.log.error(err_msg)
-            raise exception.BadValue(err_msg)
+        """TODO: Implement this function"""
+        pass
 
     def listFieldsFromWorkitem(self, copied_from, keep=False):
         """List all the attributes to be rendered directly from some
